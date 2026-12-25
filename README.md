@@ -1,3 +1,6 @@
+# DOWNLOAD HERE:
+## [v-alpha-0](https://github.com/heelypeely/babymonitor/releases/download/v.a0/Baby.Monitor.zip)
+
 How this works:
 
 If you don't care about your privacy that much

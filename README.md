@@ -1,5 +1,5 @@
 # DOWNLOAD HERE:
-## [v-alpha-0](https://github.com/heelypeely/babymonitor/releases/download/v.a0/Baby.Monitor.zip)
+[download link](https://github.com/heelypeely/babymonitor/releases/download/v.a0/BabyMonitor.dmg)
 
 How this works:
 

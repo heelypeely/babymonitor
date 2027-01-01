@@ -1,5 +1,5 @@
-# DOWNLOAD HERE:
-[download link](https://github.com/heelypeely/babymonitor/releases/download/v.a0/BabyMonitor.dmg)
+# DOWNLOAD NEWEST VERSION HERE:
+[link](https://github.com/heelypeely/babymonitor/releases/download/v.a1/BabyMonitor.dmg)
 control + click and then click open (try multiple times). i'm not smart enough to write malware i promise.
 
 How this works:
